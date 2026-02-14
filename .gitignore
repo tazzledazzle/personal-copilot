@@ -1,0 +1,20 @@
+# Bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# LocalGPT / workspace data (optional)
+.localgpt/
+*.sqlite
+*.sqlite-journal
