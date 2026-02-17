@@ -1,0 +1,2 @@
+[console_scripts]
+localgpt = localgpt.cli.main:main

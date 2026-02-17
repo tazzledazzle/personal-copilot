@@ -1,0 +1,31 @@
+# Personal-copilot / LocalGPT-style config
+# Copy to ~/.localgpt/config.toml or set LOCALGPT_CONFIG
+
+[agent]
+default_model = "ollama/llama3"
+context_window = 128000
+reserve_tokens = 8000
+
+[providers.ollama]
+endpoint = "http://localhost:11434"
+model = "llama3"
+
+# [providers.openai]
+# api_key = "${OPENAI_API_KEY}"
+# base_url = "https://api.openai.com/v1"
+
+[tools]
+bash_timeout_ms = 30000
+web_fetch_max_bytes = 10000
+# bash_allowlist = ["ls", "cat", "pytest", "python"]
+
+[memory]
+workspace = "~/.localgpt/workspace"
+
+[skills]
+# path = "${CODEX_HOME}/skills"
+
+[server]
+enabled = true
+port = 31327
+bind = "127.0.0.1"
